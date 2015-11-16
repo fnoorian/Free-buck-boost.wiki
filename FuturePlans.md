@@ -12,12 +12,15 @@ Finalizing the current system.
 A Linux based manager using Raspberry Pi
 
 Overall view:
+
 1. Every few seconds, reads state of 
   - battery
   - solar panel
   - grid and load power, temperature, other stuff
+
    using the current Python API and store in local database (averaging to reduce data size)
-2. Every 15 minutes
+
+1. Every 15 minutes
   - upload the status through a web-service to cloud
   - Ask server for optimal battery schedule for n-steps ahead, update local database
   - Get load profile, add to local database
