@@ -1,5 +1,3 @@
-# Future Plans
-
 ## Project 1
 
 Finalizing the current system.
@@ -31,3 +29,7 @@ A Wifi manager using ESP2866 and I2C
  - send command over I2C / or read from I2C device
  - Write driver similar to the current Python json/serial driver
  - Implement Raspberry code (project 2) in Lua
+
+## Project 4
+Improve FreeChargeController's board layout.
+Original schematic and layout can be found here: http://www.freechargecontroller.org/#Version_4.04
